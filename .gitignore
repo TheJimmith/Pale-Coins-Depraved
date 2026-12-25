@@ -1,0 +1,9 @@
+/build/
+*.win
+*.win.*
+*.delta
+*.gml
+*.zip
+*.exe
+*.dll
+__pycache__/
